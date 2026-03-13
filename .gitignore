@@ -1,0 +1,25 @@
+# Model weights
+training/best_model.pth
+training/best_pretrained_model.pth
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+frontend/node_modules/
+
+# Upload/output folders
+backend/uploads/
+backend/outputs/
+inference/outputs/
+inference/yolo_outputs/
+
+# YOLOv8 weights
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db

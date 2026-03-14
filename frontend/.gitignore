@@ -1,0 +1,51 @@
+<<<<<<< HEAD
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+=======
+# Model weights
+training/best_model.pth
+training/best_pretrained_model.pth
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+frontend/node_modules/
+
+# Upload/output folders
+backend/uploads/
+backend/outputs/
+inference/outputs/
+inference/yolo_outputs/
+
+# YOLOv8 weights
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
+>>>>>>> 64c75c42acda93709953b0642f1b572016ee09d5

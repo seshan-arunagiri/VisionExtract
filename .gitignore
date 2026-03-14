@@ -1,12 +1,11 @@
-# Model weights
-training/best_model.pth
-training/best_pretrained_model.pth
-
-# Python
 venv/
 __pycache__/
 *.pyc
 *.pyo
+
+# Model weights
+*.pt
+*.pth
 
 # Node
 frontend/node_modules/
@@ -17,8 +16,8 @@ backend/outputs/
 inference/outputs/
 inference/yolo_outputs/
 
-# YOLOv8 weights
-*.pt
+# Dataset
+dataset/
 
 # OS
 .DS_Store
